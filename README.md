@@ -1,3 +1,3 @@
 # agent-team-workspace
 
-Bob was here
+Scratch workspace for small experiments and repository setup tests.
